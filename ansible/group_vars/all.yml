@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/zverobot1k/devops-ci-app"
+app_tag: "f74fafa1b2b5d715fda7a9ce3859c666d000232b"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
